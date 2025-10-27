@@ -1,0 +1,19 @@
+body {
+      font-family : Arial,sans-serif;
+      margin : 0;
+      padding :0;
+      line-height : 1.6;
+      background-color:rgb(182, 246, 255);
+      color : rgb(42, 165, 124); 
+     }
+header{
+       background :#138681;
+       color :white;
+       text-align:center;
+       padding :2ree 0 ; 
+      }
+nav{
+    background :rgb(107, 189, 178);
+    padding : 0.5 rem;
+    text-align :center;
+   }
